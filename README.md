@@ -4,6 +4,11 @@
 
 An offline Python prototype for calculating 15-minute electrical demand from per-minute meter data, identifying high demand, detecting data gaps, and producing a standalone operational dashboard. This is a simulation-ready engineering project, not a certified meter, live factory connection or automated protection relay.
 
+## Hardware / Components Required
+
+- One computer with Python 3.10+ and a web browser.
+- No physical meter, microcontroller or other electronic components required for the offline synthetic-data demonstration.
+
 ## Why it matters
 
 Factories can draw large amounts of power during overlapping motor starts and process loads. Understanding demand intervals helps identify where load scheduling and energy audits may be valuable. Unlike a simple peak-reading script, this implementation refuses to calculate demand for incomplete periods.
